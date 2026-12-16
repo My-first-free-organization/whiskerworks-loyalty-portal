@@ -9,7 +9,7 @@ export interface LitterBoxRequest {
 
 export class LitterBoxService {
   private readonly log = new Logger('litter-box');
-  private readonly maxRetries = 5;
+  private readonly maxRetries = 3;
 
   async handle(req: LitterBoxRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
